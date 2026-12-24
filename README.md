@@ -1,7 +1,7 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Sithija Jayasinghe. Full-stack developer in Colombo. I work on a CRM, a mobile app and the tools around them." width="100%">
+  <img src="./assets/header-light.svg" alt="Sithija Jayasinghe. Full-stack developer in Colombo. Ships production software. Led a team of ten. Publishes open-source tools." width="100%">
 </picture>
 </p>
 
