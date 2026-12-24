@@ -1,13 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Sithija Jayasinghe. Software engineer in Colombo. Ships production software, leads a team of ten.">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220" role="img" aria-label="Sithija Jayasinghe. Full-stack developer in Colombo. CRM and mobile apps at work. My own tools in Go and Node.">
 <title>Sithija Jayasinghe</title>
 <style>
 .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Helvetica Neue',Arial,sans-serif}
 .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace}
 </style>
-<text x="1" y="58" class="m" font-size="12" letter-spacing="2" fill="#59636e">SOFTWARE ENGINEER / COLOMBO, LK</text>
+<text x="1" y="58" class="m" font-size="12" letter-spacing="2" fill="#59636e">FULL-STACK DEVELOPER / COLOMBO, LK</text>
 <text x="-2" y="122" class="s" font-size="54" font-weight="600" letter-spacing="-1.5" fill="#0d1117">Sithija Jayasinghe</text>
 <line x1="1" y1="150" x2="899" y2="150" stroke="#d1d9e0" stroke-width="1"/>
 <rect x="1" y="149" width="64" height="3" fill="#0d1117"/>
-<text x="1" y="184" class="s" font-size="17" fill="#59636e">Ships production software. Leads a team of ten. Publishes tools on npm.</text>
+<text x="1" y="184" class="s" font-size="17" fill="#59636e">CRM and mobile apps at work. My own tools in Go and Node.</text>
 <text x="899" y="184" text-anchor="end" class="m" font-size="12" letter-spacing="1" fill="#59636e">2026</text>
 </svg>
