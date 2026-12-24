@@ -25,7 +25,7 @@ That code is private. This is what I build in the open:
 
 **[mac-dock](https://github.com/sithija-jayasinghe/mac-dock)**: turns an iPhone into a control dock for a Mac, with pull requests, coding sessions and system controls. Node, Express.
 
-**[errbuddy](https://github.com/sithija-jayasinghe/errbuddy)**: explains terminal errors in plain English using a local AI model. [On npm](https://www.npmjs.com/package/error-solution-ai-buddy).
+**[error-solution-ai-buddy](https://github.com/sithija-jayasinghe/error-solution-ai-buddy)**: explains terminal errors in plain English using a local AI model. [On npm](https://www.npmjs.com/package/error-solution-ai-buddy).
 
 **[DMT time study](https://github.com/sithija-jayasinghe/DMT)**: replaced paper time studies at Sri Lanka's Department of Motor Traffic. Sinhala, Tamil and English.
 
