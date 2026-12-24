@@ -1,22 +1,34 @@
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg">
-  <img src="./assets/header-light.svg" alt="Sithija Jayasinghe. Full-stack developer in Colombo. CRM and mobile apps at work. My own tools in Go and Node." width="100%">
+  <img src="./assets/header-light.svg" alt="Sithija Jayasinghe. Full-stack developer in Colombo. I work on a CRM, a mobile app and the tools around them." width="100%">
 </picture>
 </p>
 
-I work at Acumen Intelligence, on a CRM, a staff app for iOS and Android, and an email analytics tool. These are my own:
+At Acumen Intelligence I work on the software the company uses every day:
 
-**[Recoverproof](https://github.com/sithija-jayasinghe/recoverproof)**: restores your backup, starts your app on it with the network cut off, and fails if the pages don't load. Go. SQLite only for now.
+**CRM**: part of a small team building it, from permissions and database migrations to production releases. Vue, Express, MySQL.
 
-**[mac-dock](https://github.com/sithija-jayasinghe/mac-dock)**: my iPhone on a stand, controlling my Mac. [v1.11.1](https://github.com/sithija-jayasinghe/mac-dock/releases/tag/v1.11.1) exists because tapping Allow twice could approve something I hadn't read.
+**Staff app**: live on the App Store and Google Play. Flutter, Firebase.
 
-**[Race Control](https://github.com/sithija-jayasinghe/race-control)**: a pit wall for a team's coding agents. It flags two agents in the same file and holds a risky change until a lead says yes. Not deployed yet.
+**Email analytics platform**: built from scratch, with live webhooks and encrypted off-site backups. Flask, SQLite, Docker.
 
-**[errbuddy](https://github.com/sithija-jayasinghe/errbuddy)**: put it in front of any command. Same output, same exit code, plus what went wrong in plain English. [On npm](https://www.npmjs.com/package/error-solution-ai-buddy).
+**Client review portal**: built from scratch. Clients pin comments straight onto a design and approve it there. React, TypeScript, Python.
+
+I also led ten developers building **BuildFlow**, a construction ERP, and designed its architecture, APIs and database. Angular, Spring Boot, MySQL.
+
+That code is private. This is what I build in the open:
+
+**[Recoverproof](https://github.com/sithija-jayasinghe/recoverproof)**: came out of testing the backups on that email platform. It restores a backup, starts the app on it with the network cut off, and fails if the pages don't load. Go.
+
+**[Race Control](https://github.com/sithija-jayasinghe/race-control)**: live oversight for teams using AI coding agents. Leads see every session, set rules, and approve risky changes from their phone. TypeScript, Fastify, WebSockets, Postgres. In development.
+
+**[mac-dock](https://github.com/sithija-jayasinghe/mac-dock)**: turns an iPhone into a control dock for a Mac, with pull requests, coding sessions and system controls. Node, Express.
+
+**[errbuddy](https://github.com/sithija-jayasinghe/errbuddy)**: explains terminal errors in plain English using a local AI model. [On npm](https://www.npmjs.com/package/error-solution-ai-buddy).
 
 **[DMT time study](https://github.com/sithija-jayasinghe/DMT)**: replaced paper time studies at Sri Lanka's Department of Motor Traffic. Sinhala, Tamil and English.
 
-Before this I led ten developers on a construction ERP, taught programming to HND students and co-ran an events company. BIT from UCSC.
+BIT from the University of Colombo School of Computing.
 
 [LinkedIn](https://www.linkedin.com/in/sithija-harshana-jayasinghe-552822340) &nbsp;/&nbsp; [Portfolio](https://sithijaharshana.netlify.app/) &nbsp;/&nbsp; [Email](mailto:harshanajayasinghe113@gmail.com)
